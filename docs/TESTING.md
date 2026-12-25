@@ -1,5 +1,7 @@
 # Verification report · 24 December 2026
 
+[Live demo](https://nainmanoj713-cyber.github.io/CampusConnect-AI/) · [Public source](https://github.com/nainmanoj713-cyber/CampusConnect-AI) · [Watch the 2:40 walkthrough](https://nainmanoj713-cyber.github.io/CampusConnect-AI/CampusConnect-AI-Demo.mp4)
+
 Windows, Node 24.24.0, installed Google Chrome via Playwright Core 1.66.1, axe-core 4.14.1. Tests used ephemeral loopback servers, isolated browser contexts, fictional data and simulated model responses. No external model requests or paid services were used.
 
 ## Commands executed
@@ -39,4 +41,4 @@ Seven initial app assets totaled **75,574 bytes** before compression and **26,49
 
 ## Boundaries
 
-No authorized Gemini key was present. Model quality, account permissions and actual quota behavior were not tested. No Android emulator was found on PATH or in the default Windows SDK location. Browser viewport testing does not establish native device compatibility. No Safari, Firefox, physical device, manual screen reader, production load, independent security audit, real account, deployment or calendar client import test was performed. The PDF tests do not establish support for arbitrary PDFs, encrypted files, scans or unusual fonts. A delayed endpoint is not a complete network-throttling study.
+No authorized Gemini key was present. Model quality, account permissions and actual quota behavior were not tested. The initial search did not find an emulator. See the subsequent [Android report](ANDROID.md) and [final release results](RELEASE.md). Browser viewport testing does not establish native device compatibility. No Safari, Firefox, physical device, manual screen reader, production load, independent security audit, real account, deployment or calendar client import test was performed. The PDF tests do not establish support for arbitrary PDFs, encrypted files, scans or unusual fonts. A delayed endpoint is not a complete network-throttling study.

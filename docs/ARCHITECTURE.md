@@ -1,5 +1,7 @@
 # How CampusConnect AI works
 
+[Live demo](https://nainmanoj713-cyber.github.io/CampusConnect-AI/) · [Public source](https://github.com/nainmanoj713-cyber/CampusConnect-AI) · [Watch the 2:40 walkthrough](https://nainmanoj713-cyber.github.io/CampusConnect-AI/CampusConnect-AI-Demo.mp4)
+
 The prototype already used browser modules, a Node HTTP server, sample records and localStorage. This iteration keeps those boundaries and changes the optional model provider to Gemini. The application can run without a provider account.
 
 ```mermaid

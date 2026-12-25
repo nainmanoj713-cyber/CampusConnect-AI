@@ -1,5 +1,7 @@
 # CampusConnect AI
 
+[Live demo](https://nainmanoj713-cyber.github.io/CampusConnect-AI/) · [Public source](https://github.com/nainmanoj713-cyber/CampusConnect-AI) · [Watch the 2:40 walkthrough](https://nainmanoj713-cyber.github.io/CampusConnect-AI/CampusConnect-AI-Demo.mp4)
+
 **Cosmo Hacks 2026 · College / University · Tech for Student & Community Life**
 
 Read a campus notice, verify the source, and turn it into a calendar entry. This fictional Oakbridge campus demo combines deadline planning, bilingual help and simulated student services. The default experience needs no account or provider credentials.
@@ -81,26 +83,15 @@ node browser-check.mjs
 
 See the [test report](docs/TESTING.md) for executed checks and gaps.
 
-## Public GitHub and free hosting
+## Deployment and evidence
 
-1. Review the project, third-party license and [eligibility checklist](docs/CHECKLIST.md). Check `git status --short -uall` and confirm no local secrets or private files will be published.
-2. Sign into GitHub and create an empty public repository named CampusConnect-AI. Publish the reviewed files with GitHub Desktop or use the following commands from this folder, replacing YOUR_ACCOUNT. Use your own authenticated Git session. Do not add an access token to the URL.
+The HTTPS site publishes the public directory and demo movie on the gh-pages branch. It runs in Demo Mode without a server or any key. The main branch retains the Node API. For Gemini, use the local server or the optional Render configuration with a private environment variable. Never add a key to GitHub Pages. An update to main alone does not update the separate Pages branch.
 
-```sh
-git add .gitignore README.md package.json render.yaml server.mjs public docs screenshots core.test.mjs smart.test.mjs browser-check.mjs
-git diff --cached --stat
-git commit -m "Prepare CampusConnect AI for Cosmo Hacks"
-git branch -M main
-git remote add origin https://github.com/YOUR_ACCOUNT/CampusConnect-AI.git
-git push -u origin main
-```
-
-3. In [Render](https://render.com/docs/free), connect that repository using the included `render.yaml` Blueprint or create a Node web service manually. Choose **Free**, Node 24, build command `node --check server.mjs`, start command `node server.mjs`, HOST set to 0.0.0.0 and the platform's PORT. Do not enable paid features. Leave the public demo key unset unless you have reviewed provider terms, quota and access controls.
-4. Check the HTTPS URL, `/api/mode`, a question, PDF import and refresh persistence. Free services can sleep after 15 minutes without traffic. Open the demo before presenting. Static-only GitHub Pages cannot serve the API. Hosting is optional for local evaluation.
+[Demo video](CampusConnect-AI-Demo.mp4) · [Subtitles](docs/CampusConnect.srt) · [Android report](docs/ANDROID.md) · [Release evidence](docs/RELEASE.md)
 
 ## Credits and submission
 
 OpenAI ChatGPT / Codex assisted with the prototype and upgrade, including code, original inline icons and campus SVG, sample content, test automation, debugging and documentation. Gemini is an optional runtime provider. [Mozilla PDF.js](https://github.com/mozilla/pdf.js) 6.5.438 is bundled as two unmodified distribution modules under the [Apache 2.0 license](public/vendor/LICENSE). Playwright Core and axe-core are development tools. Prettier was used for formatting.
 
-[Devpost draft and disclosure](docs/DEVPOST.md) · [Recording script](docs/DEMO.md) · [Readiness checklist](docs/CHECKLIST.md). No public repository, hosted URL or submission is claimed.
+[Devpost draft and disclosure](docs/DEVPOST.md) · [Recording script](docs/DEMO.md) · [Readiness checklist](docs/CHECKLIST.md). Devpost submission remains with the owner.
 

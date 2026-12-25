@@ -1,41 +1,69 @@
-# Demo script · target 2 minutes 35 seconds
+# CampusConnect AI · recorded walkthrough
 
-Run in a clean browser profile. Use the dashboard and keep Demo mode visible. Prepare a one-page text PDF from the sample below. Use a future year when rehearsing. Time the actual recording and check captions.
+[Live demo](https://nainmanoj713-cyber.github.io/CampusConnect-AI/) · [Public source](https://github.com/nainmanoj713-cyber/CampusConnect-AI) · [Watch the 2:40 walkthrough](https://nainmanoj713-cyber.github.io/CampusConnect-AI/CampusConnect-AI-Demo.mp4)
 
-> Oakbridge winter research workshop. Only undergraduate students are eligible. Submit the registration form by 17 January 2027. Bring your campus ID to Room 5 on 20 January 2027.
+[Organizer rules](https://www.cosmohacks.com/rules.html) require an accessible 2–3 minute demonstration. The 2:40 walkthrough opens with the division. It uses actual browser captures edited into timed scenes. The mobile sequence shows responsive Chrome viewports. The narration is synthesized with Microsoft Zira.
 
-### 0:00–0:17 · Opening
+**0:00** College and University division. Welcome to CampusConnect AI.
 
-“College / University division, Cosmo Hacks 2026. This is CampusConnect AI. An exam form, a workshop and a scholarship all have different deadlines. We built one place to turn those announcements into action.”
+**0:05** A student finds a workshop notice, buried in a group chat.
 
-Show the dashboard. Identify the fictional campus and demo mode.
+**0:10** Two dates stand out. Which one is the deadline?
 
-### 0:17–0:52 · Follow one notice
+**0:15** Let's follow that notice through our fictional campus in Demo Mode.
 
-“Here’s a workshop circular. I’ll select a text PDF. It’s read on this device, and I can correct the text before analysis. The form is due on the seventeenth. The workshop itself is on the twentieth. I can see the sentence behind each date, the eligibility requirement and what I need to bring. I’ll save just the application deadline.”
+**0:20** The Notice Reader accepts pasted text or a PDF.
 
-Upload, analyze, expand the source and save. If the sample deadline has passed, use an updated future date in both the PDF and narration.
+**0:25** Here, I select a workshop circular. The browser reads it locally.
 
-### 0:52–1:18 · Action Center
+**0:30** Before analysis, I can check the extracted wording for mistakes.
 
-“My deadline now sits beside academic tasks, scholarships and requests. I can add a personal reminder, mark a task done and export upcoming dates to my calendar. These suggestions are local. With Gemini enabled, the planner can prioritize categories and days remaining without needing my reminder titles.”
+**0:35** January seventeenth is the application deadline. The workshop is three days later.
 
-Show the saved sentence, add a reminder and export.
+**0:40** Each result points back to the exact sentence in the notice.
 
-### 1:18–1:40 · Ask in two languages
+**0:45** One click saves that deadline to my Action Center.
 
-“Let’s ask about the library and then ask ‘Where?’ The source stays visible. Now I’ll ask ‘बस कब चलती है?’ The shuttle answer appears in Hindi. For a question outside the sample records, the assistant acknowledges the gap.”
+**0:50** Here, campus deadlines and scholarship dates share a single timeline.
 
-Ask “Library hours?”, “Where?”, then use the Hindi suggestion and ask “Astronomy lab?”.
+**0:55** I can add my own reminder to prepare a transcript.
 
-### 1:40–2:10 · Community tools
+**1:00** Completing it updates the list. I can undo that, too.
 
-“Here I’ve lost black earbuds near the library. The app explains why an existing listing might match. A claim records a local status. For an internet outage, the complaint tool suggests IT and drafts a request. Nothing goes to a real college. The scholarship filters explain which sample requirements my inputs meet.”
+**1:05** I can also download upcoming dates for my calendar.
 
-Show matching, draft preview and a marks filter. Use fictional details only.
+**1:10** What if I need somewhere to study for exams?
 
-### 2:10–2:35 · Design and close
+**1:15** The assistant answers from sample records and names the source.
 
-“We used browser modules, PDF.js and Node. Optional Gemini requests use a server-side key. The model chooses from available sources, and the app checks those choices. You’ve seen the no-key demo today. We used ChatGPT and Codex for development and testing. Our goal is simple. Read the notice, verify the date and leave with a plan.”
+**1:20** I can ask a follow-up without repeating the subject.
 
-End on the mobile Action Center. Show the public repository URL only after publication.
+**1:25** Students can also ask in Hindi, like this question about buses.
+
+**1:30** If the information is missing, the assistant says so.
+
+**1:35** Now imagine leaving a pair of earbuds in the library.
+
+**1:40** I enter the item, its location, and a short description.
+
+**1:45** A matching report appears, with the words that connected them.
+
+**1:50** A simulated claim tracks the request without storing my proof.
+
+**1:55** For a network outage, I describe the problem in plain English.
+
+**2:00** The app suggests the IT help desk and drafts a complaint.
+
+**2:05** I can track progress locally. Nothing goes to a real college.
+
+**2:10** Scholarship Finder checks fictional awards against the details I enter.
+
+**2:15** Adding a deadline narrows the list and explains the match.
+
+**2:20** On a small screen, the same tools work in dark mode.
+
+**2:25** This demo uses local rules. Optional Gemini ranks approved sources.
+
+**2:30** Our team used ChatGPT and Codex for development and testing.
+
+**2:35** CampusConnect AI helps students turn scattered information into a plan.

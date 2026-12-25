@@ -1,5 +1,7 @@
 # CampusConnect AI
 
+[Live demo](https://nainmanoj713-cyber.github.io/CampusConnect-AI/) · [Public source](https://github.com/nainmanoj713-cyber/CampusConnect-AI) · [Watch the 2:40 walkthrough](https://nainmanoj713-cyber.github.io/CampusConnect-AI/CampusConnect-AI-Demo.mp4)
+
 **College / University · Tech for Student & Community Life**
 
 Turn a campus circular into a plan you can check, save and take with you.
@@ -30,4 +32,4 @@ Test with students using consented examples, improve multilingual date interpret
 
 OpenAI ChatGPT / Codex substantially assisted both the initial prototype and this iteration, including interface design, code generation, the original SVG illustration, sample records, tests, debugging and documentation. Gemini is an optional runtime integration. Its role is constrained evidence selection and task ranking. The demonstration defaults to rules and fictional information. PDF.js handles text extraction. The team must review the implementation and be able to explain all submitted work.
 
-Before copying to Devpost, add the actual team names, individual contributions, public repository and accessible video in the corresponding fields. Update the live-test statement only if a live test has actually been completed.
+The walkthrough uses browser captures, Microsoft Zira synthetic narration, and FFmpeg editing. Before copying to Devpost, add the actual team names, individual contributions, public repository and accessible video in the corresponding fields. Update the live-test statement only if a live test has actually been completed.

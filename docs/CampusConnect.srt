@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:05,000
+College and University division. Welcome to
+CampusConnect AI.
+
+2
+00:00:05,000 --> 00:00:10,000
+A student finds a workshop notice, buried in a
+group chat.
+
+3
+00:00:10,000 --> 00:00:15,000
+Two dates stand out. Which one is the
+deadline?
+
+4
+00:00:15,000 --> 00:00:20,000
+Let's follow that notice through our fictional
+campus in Demo Mode.
+
+5
+00:00:20,000 --> 00:00:25,000
+The Notice Reader accepts pasted text or a
+PDF.
+
+6
+00:00:25,000 --> 00:00:30,000
+Here, I select a workshop circular. The
+browser reads it locally.
+
+7
+00:00:30,000 --> 00:00:35,000
+Before analysis, I can check the extracted
+wording for mistakes.
+
+8
+00:00:35,000 --> 00:00:40,000
+January seventeenth is the application
+deadline. The workshop is three days later.
+
+9
+00:00:40,000 --> 00:00:45,000
+Each result points back to the exact sentence
+in the notice.
+
+10
+00:00:45,000 --> 00:00:50,000
+One click saves that deadline to my Action
+Center.
+
+11
+00:00:50,000 --> 00:00:55,000
+Here, campus deadlines and scholarship dates
+share a single timeline.
+
+12
+00:00:55,000 --> 00:01:00,000
+I can add my own reminder to prepare a
+transcript.
+
+13
+00:01:00,000 --> 00:01:05,000
+Completing it updates the list. I can undo
+that, too.
+
+14
+00:01:05,000 --> 00:01:10,000
+I can also download upcoming dates for my
+calendar.
+
+15
+00:01:10,000 --> 00:01:15,000
+What if I need somewhere to study for exams?
+
+16
+00:01:15,000 --> 00:01:20,000
+The assistant answers from sample records and
+names the source.
+
+17
+00:01:20,000 --> 00:01:25,000
+I can ask a follow-up without repeating the
+subject.
+
+18
+00:01:25,000 --> 00:01:30,000
+Students can also ask in Hindi, like this
+question about buses.
+
+19
+00:01:30,000 --> 00:01:35,000
+If the information is missing, the assistant
+says so.
+
+20
+00:01:35,000 --> 00:01:40,000
+Now imagine leaving a pair of earbuds in the
+library.
+
+21
+00:01:40,000 --> 00:01:45,000
+I enter the item, its location, and a short
+description.
+
+22
+00:01:45,000 --> 00:01:50,000
+A matching report appears, with the words that
+connected them.
+
+23
+00:01:50,000 --> 00:01:55,000
+A simulated claim tracks the request without
+storing my proof.
+
+24
+00:01:55,000 --> 00:02:00,000
+For a network outage, I describe the problem
+in plain English.
+
+25
+00:02:00,000 --> 00:02:05,000
+The app suggests the IT help desk and drafts a
+complaint.
+
+26
+00:02:05,000 --> 00:02:10,000
+I can track progress locally. Nothing goes to
+a real college.
+
+27
+00:02:10,000 --> 00:02:15,000
+Scholarship Finder checks fictional awards
+against the details I enter.
+
+28
+00:02:15,000 --> 00:02:20,000
+Adding a deadline narrows the list and
+explains the match.
+
+29
+00:02:20,000 --> 00:02:25,000
+On a small screen, the same tools work in dark
+mode.
+
+30
+00:02:25,000 --> 00:02:30,000
+This demo uses local rules. Optional Gemini
+ranks approved sources.
+
+31
+00:02:30,000 --> 00:02:35,000
+Our team used ChatGPT and Codex for
+development and testing.
+
+32
+00:02:35,000 --> 00:02:40,000
+CampusConnect AI helps students turn scattered
+information into a plan.
+
