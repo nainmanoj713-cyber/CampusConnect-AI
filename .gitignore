@@ -1,0 +1,5 @@
+.env
+.env.*
+node_modules/
+*.log
+CampusConnect-AI-review.zip
