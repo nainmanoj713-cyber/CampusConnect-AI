@@ -92,9 +92,9 @@ export async function pdfText(file) {
     (await file.slice(0, 5).text()) !== '%PDF-'
   )
     throw Error('Choose a valid PDF up to 5 MB.')
-  const pdf = await import('./vendor/build/pdf.min.mjs')
+  const pdf = await import('./vendor/build/pdf.min.mjs?compat=1')
   pdf.GlobalWorkerOptions.workerSrc = new URL(
-    './vendor/build/pdf.worker.min.mjs',
+    './vendor/build/pdf.worker.min.mjs?compat=1',
     import.meta.url,
   ).href
   const job = pdf.getDocument({
@@ -102,9 +102,14 @@ export async function pdfText(file) {
     isEvalSupported: false,
     stopAtErrors: true,
   })
-  const timer = setTimeout(() => job.destroy(), 15000)
+  let timer
   try {
-    const doc = await job.promise
+    const doc = await Promise.race([
+      job.promise,
+      new Promise((_, reject) => {
+        timer = setTimeout(() => reject(Error('PDF timeout')), 15000)
+      }),
+    ])
     if (doc.numPages > 12) throw Error('Use up to 12 pages.')
     let text = ''
     for (let i = 1; i <= doc.numPages; i++) {
@@ -128,6 +133,6 @@ export async function pdfText(file) {
     )
   } finally {
     clearTimeout(timer)
-    await job.destroy()
+    job.destroy().catch(() => {})
   }
 }
